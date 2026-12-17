@@ -1,9 +1,9 @@
-- **Interests**: Servers, Cloud Native. (I'll eventually want to learn BSD and other Unix OSes)
+- **Interests**: Native Apps, Servers, Linux... (I'll eventually want to learn the BSD family and other Unix OSes)
 - **Education**: Systems Engineering at [UTB](https://github.com/ISCOUTB)
 - **Languages**: C, Python, Bash, JS/TS, SQL
   - **Preferred**: C, Bash
   - **Frameworks**: ReactJS, NextJS, NestJS
-- **Tools**: Git, Docker, VSCode
+- **Tools**: Git, Docker, Podman, VSCode
 - **Links**
   - [**Website**](web.jhx.homes)
   - **<a rel="me" href="https://mastodon.social/@jhxnnat">Mastodon</a>**
