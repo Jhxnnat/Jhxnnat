@@ -8,3 +8,4 @@
   - [**Website**](web.jhx.homes)
   - **<a rel="me" href="https://mastodon.social/@jhxnnat">Mastodon</a>**
   - [**Codeberg**](https://codeberg.org/jhxnnat)
+  - [**Tangled**](https://tangled.org/jhx.homes)
